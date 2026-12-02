@@ -1,0 +1,8 @@
+item,value
+mlp_8-8-1_int8_n_weights,72
+mlp_flash_bytes_int8_storage_counted,113
+mlp_ram_bytes_inference_counted,28
+feature_extractor_state_bytes_counted,164
+c_native_matches_python_reference,True
+arm_cortex_m4_object_text_bytes_measured,290
+arm_cortex_m4_object_data_bytes_measured,0
