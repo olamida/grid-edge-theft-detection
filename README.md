@@ -62,7 +62,7 @@ PYTHONPATH=src python -m pytest -q tests              # 21 passed (the C bit-exa
 for e in e1_detection e2_balance_sensitivity e3_localisation e4_quantisation; do python experiments/$e.py; done
 python experiments/make_figures.py
 ```
-Re-running the four experiments reproduced all six shipped CSVs byte-for-byte. Seeded; no network needed.
+Re-running the four experiments reproduced the seeded numerical results. The compiled object-size row depends on the clang version and may differ by a few bytes. Seeded; no network needed.
 
 ## How this connects
 `tinyml-edge-lab` studies the same quantisation question (bit-width vs accuracy and footprint) on a different task; `iot-energy-lab` models the reporting-policy and battery trade-off that the uplink numbers here feed into. A hardware follow-up would run the integer detector on a real MCU and measure current with an energy profiler.
